@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import SmoothScroll from "./SmoothScroll";
 import LanguageSwitcher from "./LanguageSwitcher";
-import { type Locale, defaultLocale } from "../i18n/config";
+import { type Locale, defaultLocale, brochureUrls } from "../i18n/config";
 import { type Dictionary } from "../i18n/types";
 
 interface HeaderProps {
@@ -28,7 +28,7 @@ export default function Header({ locale, dict }: HeaderProps) {
     { label: dict.navigation.searchEngine, href: "https://search.aidimsum.com/" },
     { label: dict.navigation.library, href: "https://search.aidimsum.com/library" },
     { label: dict.navigation.appStore, href: "https://search.aidimsum.com/appStore" },
-    { label: dict.navigation.docs, href: "https://search.aidimsum.com/docs" },
+    { label: dict.navigation.docs, href: brochureUrls[locale] },
     { label: dict.navigation.projectBoard, href: "https://github.com/NonceGeek/dim-sum-app/issues" },
   ];
 
