@@ -1,9 +1,24 @@
 {
   "items": [
     {
-      "title": "OpenClaw， AI 机遇还是 Fomo 陷阱? | 社区沙龙",
-      "image": "/news_1.png",
-      "link": "https://mp.weixin.qq.com/s/DSEQWiHXc-qf4gXd5RRR0Q"
+      "title": "自进化多Agent通用语音适配系统 | 社区沙龙",
+      "image": "/news_6.webp",
+      "link": "https://mp.weixin.qq.com/s/j5UNkHgfbnJSVeW6DfaJzA"
+    },
+    {
+      "title": "语料平台小程序构建之路 | 社区沙龙",
+      "image": "/news_5.webp",
+      "link": "https://mp.weixin.qq.com/s/AlbjOUi0RCYSyk5I-A7Guw"
+    },
+    {
+      "title": "DimSum前端构建之路 | 社区沙龙",
+      "image": "/news_4.webp",
+      "link": "https://mp.weixin.qq.com/s/1jewUNvlIV9RciIOOQQNpQ"
+    },
+    {
+      "title": "语料采集标注 App 的进化之路 | 社区沙龙",
+      "image": "/news_3.webp",
+      "link": "https://mp.weixin.qq.com/s/1zLpxIK42YreTUDtvl3F8Q"
     },
     {
       "title": "AI Agent：玩具还是科技未来? | 社区沙龙",
@@ -11,24 +26,9 @@
       "link": "https://mp.weixin.qq.com/s/Rk4h6PJA0rAh0-2zDHAuEg"
     },
     {
-      "title": "语料采集标注 App 的进化之路 | 社区沙龙",
-      "image": "/news_3.png",
-      "link": "https://mp.weixin.qq.com/s/1zLpxIK42YreTUDtvl3F8Q"
-    },
-    {
-      "title": "DimSum前端构建之路 | 社区沙龙",
-      "image": "/news_4.png",
-      "link": "https://mp.weixin.qq.com/s/1jewUNvlIV9RciIOOQQNpQ"
-    },
-    {
-      "title": "语料平台小程序构建之路 | 社区沙龙",
-      "image": "/news_5.png",
-      "link": "https://mp.weixin.qq.com/s/AlbjOUi0RCYSyk5I-A7Guw"
-    },
-    {
-      "title": "自进化多Agent通用语音适配系统 | 社区沙龙",
-      "image": "/news_6.png",
-      "link": "https://mp.weixin.qq.com/s/j5UNkHgfbnJSVeW6DfaJzA"
+      "title": "OpenClaw， AI 机遇还是 Fomo 陷阱? | 社区沙龙",
+      "image": "/news_1.png",
+      "link": "https://mp.weixin.qq.com/s/DSEQWiHXc-qf4gXd5RRR0Q"
     }
   ]
 }
